@@ -12,7 +12,7 @@ const structuredData = {
       contactPoint: {
         '@type': 'ContactPoint',
         telephone: '+56928260797',
-        contactType: 'sales',
+        contactType: 'commercial enquiries',
         availableLanguage: 'en',
       },
     },
