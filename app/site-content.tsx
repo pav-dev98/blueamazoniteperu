@@ -51,7 +51,7 @@ export function SiteContent() {
       </header>
       <main id="main">
         <section className="hero" id="top" aria-labelledby="hero-title">
-          <div className="hero-copy"><p className="eyebrow">Peru · Commercial supply</p><h1 id="hero-title">Natural amazonite,<br /><em>shown as it is.</em></h1><p className="hero-intro">Blue Amazonite Peru presents rough, unpolished Peruvian amazonite for wholesale and commercial conversations.</p><a className="button button-dark" href="#contact">Request a quote <span>↘</span></a></div>
+          <div className="hero-copy"><p className="eyebrow">Peru · Commercial supply</p><h1 id="hero-title">Natural amazonite,<br /><em>shown as it is.</em></h1><p className="hero-intro">Blue Amazonite Peru supplies natural Peruvian amazonite in rough / unpolished form for international wholesale and commercial enquiries.</p><a className="button button-dark" href="#contact">Request a quote <span>↘</span></a></div>
           <figure className="hero-image evidence-image"><img src={imagePath('WhatsApp Image 2026-09-11 at 12.46.59.jpeg')} width="1600" height="1507" alt="Close view of natural rough blue amazonite pieces" fetchPriority="high" /><figcaption><span>Material view</span><span>Unpolished</span></figcaption></figure>
           <p className="hero-note">A direct presentation of the material—its colour, texture and naturally irregular forms.</p>
         </section>
