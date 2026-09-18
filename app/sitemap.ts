@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [{ url: 'https://blueamazoniteperu.com/', lastModified: new Date() }];
+  return [{ url: 'https://web.blueamazoniteperu.com/' }];
 }
