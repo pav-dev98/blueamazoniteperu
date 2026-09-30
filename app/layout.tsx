@@ -41,6 +41,9 @@ const structuredData = {
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://web.blueamazoniteperu.com'),
+  verification: {
+    google: '4jVGXmqSkZVd2vYhFp15piVoF8MkbLi3gb1AzyjGbq4',
+  },
   title: 'Blue Amazonite Peru | Natural Rough Amazonite',
   description: 'Blue Amazonite Peru presents natural Peruvian amazonite in rough, unpolished form for wholesale and commercial enquiries.',
   keywords: ['Peruvian Amazonite', 'Amazonite Peru', 'Rough Amazonite', 'Natural Amazonite', 'Amazonite Wholesale', 'Peruvian Amazonite Supplier'],
