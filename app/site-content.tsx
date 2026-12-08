@@ -7,11 +7,11 @@ type GalleryImage = { source: string; alt: string; className: string; width: num
 const imagePath = (name: string) => `/images/${encodeURIComponent(name)}`;
 
 const galleryImages: GalleryImage[] = [
-  { source: imagePath('WhatsApp Image 2026-09-11 at 12.46.59(1).jpeg'), alt: 'Large rough amazonite pieces shown at hand scale', className: 'photo-a', width: 1282, height: 1599 },
-  { source: imagePath('WhatsApp Image 2026-09-11 at 12.46.59(2).jpeg'), alt: 'Natural rough amazonite pieces with blue-green colour variation', className: 'photo-b', width: 1600, height: 1507 },
-  { source: imagePath('WhatsApp Image 2026-09-11 at 12.46.59(3).jpeg'), alt: 'Close photograph showing rough texture of amazonite', className: 'photo-c', width: 1282, height: 1599 },
-  { source: imagePath('WhatsApp Image 2026-09-11 at 12.46.59(4).jpeg'), alt: 'Rough blue amazonite pieces photographed in daylight', className: 'photo-d', width: 1600, height: 1600 },
-  { source: imagePath('WhatsApp Image 2026-09-11 at 12.46.59(7).jpeg'), alt: 'Grouped rough amazonite pieces with naturally irregular shape', className: 'photo-e', width: 1600, height: 1600 },
+  { source: imagePath('blue-amazonite-peru-large-rough-pieces.jpeg'), alt: 'Large rough amazonite pieces shown at hand scale', className: 'photo-a', width: 1282, height: 1599 },
+  { source: imagePath('blue-amazonite-peru-natural-color-variation.jpeg'), alt: 'Natural rough amazonite pieces with blue-green colour variation', className: 'photo-b', width: 1600, height: 1507 },
+  { source: imagePath('blue-amazonite-peru-rough-texture.jpeg'), alt: 'Close photograph showing rough texture of amazonite', className: 'photo-c', width: 1282, height: 1599 },
+  { source: imagePath('blue-amazonite-peru-rough-stones-daylight.jpeg'), alt: 'Rough blue amazonite pieces photographed in daylight', className: 'photo-d', width: 1600, height: 1600 },
+  { source: imagePath('blue-amazonite-peru-irregular-rough-pieces.jpeg'), alt: 'Grouped rough amazonite pieces with naturally irregular shape', className: 'photo-e', width: 1600, height: 1600 },
 ];
 
 export function SiteContent() {
@@ -52,15 +52,15 @@ export function SiteContent() {
       <main id="main">
         <section className="hero" id="top" aria-labelledby="hero-title">
           <div className="hero-copy"><p className="eyebrow">Peru · Commercial supply</p><h1 id="hero-title">Natural amazonite,<br /><em>shown as it is.</em></h1><p className="hero-intro">Blue Amazonite Peru supplies natural Peruvian amazonite in rough / unpolished form for international wholesale and commercial enquiries.</p><a className="button button-dark" href="#contact">Request a quote <span>↘</span></a></div>
-          <figure className="hero-image evidence-image"><img src={imagePath('WhatsApp Image 2026-09-11 at 12.46.59.jpeg')} width="1600" height="1507" alt="Close view of natural rough blue amazonite pieces" fetchPriority="high" /><figcaption><span>Material view</span><span>Unpolished</span></figcaption></figure>
+          <figure className="hero-image evidence-image"><img src={imagePath('blue-amazonite-peru-rough-stones.jpeg')} width="1600" height="1507" alt="Close view of natural rough blue amazonite pieces" fetchPriority="high" /><figcaption><span>Material view</span><span>Unpolished</span></figcaption></figure>
           <p className="hero-note">A direct presentation of the material—its colour, texture and naturally irregular forms.</p>
         </section>
         <section className="material section" id="material" aria-labelledby="material-title">
           <div className="section-label"><span>01</span><p>Material</p></div><div className="material-layout"><div className="material-heading"><h2 id="material-title">Peruvian amazonite<br />in its <em>rough state.</em></h2><p>Each piece retains the variations of a natural, unpolished material. We make the material visible first, so buyers can begin from a clear view of what is being discussed.</p></div><dl className="material-facts"><div><dt>Material</dt><dd>Natural amazonite</dd></div><div><dt>Origin</dt><dd>Peru</dd></div><div><dt>Condition</dt><dd>Rough / unpolished</dd></div><div><dt>Commercial details</dt><dd>Available on request</dd></div></dl></div>
-          <figure className="wide-image evidence-image"><img src={imagePath('WhatsApp Image 2026-09-11 at 12.46.59(6).jpeg')} width="1600" height="1600" alt="Natural rough amazonite arranged in groups to show variation in size and form" loading="lazy" /><figcaption><span>Real material photograph</span><span>Colour and size variation visible</span></figcaption></figure>
+          <figure className="wide-image evidence-image"><img src={imagePath('blue-amazonite-peru-rough-stone-groups.jpeg')} width="1600" height="1600" alt="Natural rough amazonite arranged in groups to show variation in size and form" loading="lazy" /><figcaption><span>Real material photograph</span><span>Colour and size variation visible</span></figcaption></figure>
         </section>
         <section className="origin section" id="origin" aria-labelledby="origin-title">
-          <div className="section-label"><span>02</span><p>Origin</p></div><div className="origin-grid"><div className="origin-copy"><h2 id="origin-title">From Peru,<br />presented with <em>clarity.</em></h2><p>Our focus is simple: make it easy to assess Peruvian rough amazonite and start a well-informed commercial discussion.</p><p className="quiet-copy">Further provenance and sourcing details can be shared directly as part of an enquiry.</p></div><div className="origin-mark" aria-label="Peru"><span>PERU</span><i></i><i></i><i></i></div><figure className="origin-image evidence-image"><img src={imagePath('WhatsApp Image 2026-09-11 at 12.46.59(5).jpeg')} width="1156" height="1600" alt="Vertical photograph of rough blue amazonite pieces in natural variation" loading="lazy" /></figure></div>
+          <div className="section-label"><span>02</span><p>Origin</p></div><div className="origin-grid"><div className="origin-copy"><h2 id="origin-title">From Peru,<br />presented with <em>clarity.</em></h2><p>Our focus is simple: make it easy to assess Peruvian rough amazonite and start a well-informed commercial discussion.</p><p className="quiet-copy">Further provenance and sourcing details can be shared directly as part of an enquiry.</p></div><div className="origin-mark" aria-label="Peru"><span>PERU</span><i></i><i></i><i></i></div><figure className="origin-image evidence-image"><img src={imagePath('blue-amazonite-peru-unpolished-stones.jpeg')} width="1156" height="1600" alt="Vertical photograph of rough blue amazonite pieces in natural variation" loading="lazy" /></figure></div>
         </section>
         <section className="gallery section" id="gallery" aria-labelledby="gallery-title">
           <div className="gallery-intro"><div className="section-label"><span>03</span><p>Gallery</p></div><h2 id="gallery-title">Look closely.<br /><em>This is the material.</em></h2><p>Photographs are part of the conversation. Ask for additional current photographs or videos when discussing a specific requirement.</p></div>

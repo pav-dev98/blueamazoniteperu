@@ -29,7 +29,7 @@ const structuredData = {
       '@id': 'https://web.blueamazoniteperu.com/#product',
       name: 'Natural Peruvian Amazonite — Rough / Unpolished',
       description: 'Natural Peruvian amazonite in rough, unpolished form for wholesale and commercial enquiries.',
-      image: 'https://web.blueamazoniteperu.com/images/WhatsApp%20Image%202026-09-11%20at%2012.46.59.jpeg',
+      image: 'https://web.blueamazoniteperu.com/images/blue-amazonite-peru-rough-stones.jpeg',
       material: 'Natural amazonite',
       additionalProperty: [
         { '@type': 'PropertyValue', name: 'Origin', value: 'Peru' },
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     title: 'Blue Amazonite Peru | Natural Rough Amazonite',
     description: 'Natural Peruvian amazonite in rough, unpolished form. Commercial and wholesale enquiries.',
     url: '/',
-    images: [{ url: '/images/WhatsApp%20Image%202026-09-11%20at%2012.46.59.jpeg' }],
+    images: [{ url: '/images/blue-amazonite-peru-rough-stones.jpeg' }],
   },
   twitter: { card: 'summary_large_image' },
 };
